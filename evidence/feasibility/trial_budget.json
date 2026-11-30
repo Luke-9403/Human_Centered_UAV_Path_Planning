@@ -1,0 +1,101 @@
+{
+  "status": "scenario_calculation_only",
+  "rows": [
+    {
+      "conditions": 4,
+      "repeats": 4,
+      "main_trials": 16,
+      "assumed_trial_seconds": 30,
+      "assumed_fixed_minutes": 24,
+      "estimated_total_minutes": 32.0
+    },
+    {
+      "conditions": 4,
+      "repeats": 4,
+      "main_trials": 16,
+      "assumed_trial_seconds": 45,
+      "assumed_fixed_minutes": 24,
+      "estimated_total_minutes": 36.0
+    },
+    {
+      "conditions": 4,
+      "repeats": 6,
+      "main_trials": 24,
+      "assumed_trial_seconds": 30,
+      "assumed_fixed_minutes": 24,
+      "estimated_total_minutes": 36.0
+    },
+    {
+      "conditions": 4,
+      "repeats": 6,
+      "main_trials": 24,
+      "assumed_trial_seconds": 45,
+      "assumed_fixed_minutes": 24,
+      "estimated_total_minutes": 42.0
+    },
+    {
+      "conditions": 4,
+      "repeats": 8,
+      "main_trials": 32,
+      "assumed_trial_seconds": 30,
+      "assumed_fixed_minutes": 24,
+      "estimated_total_minutes": 40.0
+    },
+    {
+      "conditions": 4,
+      "repeats": 8,
+      "main_trials": 32,
+      "assumed_trial_seconds": 45,
+      "assumed_fixed_minutes": 24,
+      "estimated_total_minutes": 48.0
+    },
+    {
+      "conditions": 6,
+      "repeats": 4,
+      "main_trials": 24,
+      "assumed_trial_seconds": 30,
+      "assumed_fixed_minutes": 24,
+      "estimated_total_minutes": 36.0
+    },
+    {
+      "conditions": 6,
+      "repeats": 4,
+      "main_trials": 24,
+      "assumed_trial_seconds": 45,
+      "assumed_fixed_minutes": 24,
+      "estimated_total_minutes": 42.0
+    },
+    {
+      "conditions": 6,
+      "repeats": 6,
+      "main_trials": 36,
+      "assumed_trial_seconds": 30,
+      "assumed_fixed_minutes": 24,
+      "estimated_total_minutes": 42.0
+    },
+    {
+      "conditions": 6,
+      "repeats": 6,
+      "main_trials": 36,
+      "assumed_trial_seconds": 45,
+      "assumed_fixed_minutes": 24,
+      "estimated_total_minutes": 51.0
+    },
+    {
+      "conditions": 6,
+      "repeats": 8,
+      "main_trials": 48,
+      "assumed_trial_seconds": 30,
+      "assumed_fixed_minutes": 24,
+      "estimated_total_minutes": 48.0
+    },
+    {
+      "conditions": 6,
+      "repeats": 8,
+      "main_trials": 48,
+      "assumed_trial_seconds": 45,
+      "assumed_fixed_minutes": 24,
+      "estimated_total_minutes": 60.0
+    }
+  ]
+}
