@@ -1,38 +1,41 @@
 # 연구 진행 상태
 
-업데이트: 2026-11-30 (Asia/Seoul)
+업데이트: 2026-12-02 (Asia/Seoul).
 
 ## Current Phase
 
-연구 소개본 작성 및 초기 검토 완료. 전체 연구 기획 Goal은 부분 완료. Phase 1의 원문 검증이 막혀 있으며 후속 단계의 판단은 잠정적이다.
+사용자의 수정 방향에 따라 **moving human–moving drone의 단일 통합 연구**로 전환했다. 초기 범위 문헌조사·다중 에이전트 검토·잠정 연구계획을 작성했다. 완전한 체계적 문헌고찰·신규성 검증·실험 수행은 미완료다.
 
 ## Completed Tasks
 
-- A1–B2의 RQ·범위·비교군·평가지표·진행 기준을 4페이지 소개본에 정리.
-- 공식 연구 GitHub 자료 7건의 README/서지·구현 설명 확인.
-- 실제 subagent 3개의 독립 검토, 상호검토, 수정본 재심사 수행.
-- 검토 결과에 따라 A1/A2 범위 축소, A3/B2 조건부 보류, B1 baseline 탐색 우선으로 수정.
-- 최소 공통 플랫폼 요구사항, 통계·윤리 원칙, 첫 4주 계획 작성.
-- 가정 기반 A2 시행 수·세션시간 산술 실행. 실제 참가자 실험은 수행하지 않음.
+- 비교 대상 10편의 실제 논문 링크, evidence level, 한국어 요약, 비교표, CSV 작성.
+- 저자 공개 PDF 2편과 공식 PMLR proceedings PDF 1편의 관련 원문을 읽음. 나머지는 저자 초록·공식 문서·일부 소스 확인.
+- 세 실제 subagent가 독립 검토→상호검토→PI안 재심사를 수행했고 수정된 계획을 기록함.
+- 단일 연구 RQ·반응 데이터·조건부 예측·공통 계획기·표시 규칙·독립 인간 평가·통계·개발 요구사항 작성.
+- 대조군을 단순 예측에서 action-conditioned prediction+동일 표시로 강화. 표시 정보 중복 가능성 및 송출/인지 차이를 명시.
+- 기존 4페이지 PDF·A1–B2 프로그램은 초기안으로 보존하고 README의 현재 안내를 새 문서로 교체.
+
+## Key Findings / Decisions
+
+P01 원문에서 실제 동적 상황의 일회성 표시–행동 불일치를 확인했다. 충돌 감소는 유의하지 않았으므로 README의 경향을 효과 입증으로 확대하지 않는다. P03 MATS는 행동 조건부 예측–MPC가 이미 존재한다는 직접 근거다. 이런 조합 자체를 최초로 주장하지 않는다.
+
+초기에는 같은 action→cue 매핑·표시 시점·갱신 규칙을 모든 방법에 적용한다. AI의 기여는 그 정보 아래 인간 반응을 모델링하여 경로 선택을 개선하는지로 제한한다. cue가 계획의 결정론적 함수이면 추가 입력이 중복일 수 있다. 이를 반증 가능한 가설로 둔다.
 
 ## Evidence Status
 
-- 확인: 관련 공식 저장소 README 및 일부 BibTeX, 세션시간 산술 코드 실행.
-- 미확인: 핵심 논문 원문·후속 연구·효과크기·표본수, 최신 학술지 등재/JCR.
-- 미실행: VR/실물 실험, baseline 설치 및 성능 비교, 실제 검정력 분석.
-- 소개본은 계획이며 연구 결과·실제 안전성·학술 신규성 입증으로 해석하지 않음.
+- **원문 관련 절 확인:** Get out of the way! 저자판, How should eHMIs behave? 출판형식 PDF, MATS 공식 proceedings PDF.
+- **초록/문서·소스 확인:** Stopping by looking, Trajectron++, Social GAN, AgentFormer, Crowd-Robot Interaction, Relational Graph Learning, Adaptive Meta-Learning.
+- **드론 원문 미확보:** Mapping Safe Zones, Aerial Flight Paths for Communication, Harnessing Social Cues, Co-existing With Drones. 빈약한 README로 신규성을 판단한 앞선 해석은 철회.
+- **미실행:** 신규 모델 학습, baseline 성능 재현, VR 시스템 개발, 인간 모집/실험, 실제 비행, 실제 검정력 시뮬레이션.
 
 ## Remaining Tasks / Blocking Issues
 
-1. 학술 자료원 네트워크 접근 후 필수 출발 문헌의 정확 서지·원문·인용 관계 검증. 현재 CONNECT 403으로 차단됨.
-2. 문헌별 근거표 및 novelty 비교를 완성하고 우선순위를 재심사.
-3. 주력 연구의 상세 독립 실험계획, 사전등록·표본수 시뮬레이션, 기준 모델 구현·실행.
-4. HMD 사양·공간·IRB 및 모집 가능성에 맞춰 실행기간 산정.
-5. 공식 SCI/SCIE·JCR와 유사 게재 사례를 확인한 투고 전략 완성.
-6. 완전한 데이터 스키마/API, 개발 backlog, 후속 구현 프롬프트 작성.
+1. 학술 자료원 네트워크 접근 후 핵심 HDI·통신 계획·최신 2024–2026 문헌 및 인용 관계를 검증한다. 현재 적용된 정책은 package-manager preset이며 학술 도메인 추가 초안은 적용되지 않았다.
+2. 명시적/암묵적 communication planning 및 bidirectional eHMI 원문과 본 계획의 실제 중복을 비교한다.
+3. 자연스러운 동적 만남에서 인간 반응과 표시 가독성이 충분한지 확인할 파일럿을 준비한다. IRB 이전 참가자 모집·수집은 하지 않는다.
+4. 관측 상태, 계획 주기, 표시 유효기간, 실험실 보행 방식, 장비 제약을 정하고 공통 baseline을 구현한다.
+5. 안전한 action–cue 자료의 지원 범위, 독립 참가자 분할, 최소 의미 효과와 검정력 계획을 확정한다.
 
-## Decisions / Next Actions
+## Next Actions
 
-다섯 독립 논문을 약속하지 않는다. A1의 동적 통과 개인화 예측 문제부터 원문 차별화와 측정 가능성을 점검한다. A2는 플랫폼을 재사용하지만 A1 모델 성공에 종속되지 않는다. B1은 별도 작은 failure audit로 제한한다. A3/B2는 근거 확보 후 확대한다.
-
-환경 설정 초안에는 문헌 검증용 학술 도메인 추가를 저장했다. 저장은 현재 네트워크 적용이나 환경 게시의 증거가 아니다. 접근 설정이 적용되면 실패한 자료원부터 재시도한다. 이 부록까지 포함해 전체 연구 기획의 Definition of Done이 충족되었다고 표시하지 않는다.
+`literature/comparison.md`의 P01/P03/P04부터 연구자가 비교하고, 미확인 HDI 원문을 보완한다. 주력 후보는 `integrated_study.md`의 단일 연구다. 실험 결과나 최신성 검증 전에 논문 채택 가능성·최초성·실제 안전성을 확정하지 않는다.
